@@ -1,0 +1,95 @@
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    margin: 0px 0px 0px 0px
+}
+.section1 {
+    background-color: #1f2937;
+    padding: 16px 256px 16px 256px;
+   
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin-bottom: 64px;
+}
+
+.header text {
+    font-weight: bold;
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.header ul {
+    list-style-type: none;
+    display: flex;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+.header ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #efe7eb;
+}
+
+.b1 {
+    display: flex;
+    gap: 8px;
+}
+
+.c1 {
+    flex: 1 1 auto;
+}
+
+.c1 button {
+    border-radius: 8px;
+    background-color: #3882f6;
+    font-size: 16px;
+    font-weight: bold;
+    color: #f9faf8;
+    padding: 4px 16px 4px 16px;
+    border: none;
+}
+
+.placeholder {
+    text-align: center;
+    background-color: grey;
+    padding: 100px 150px 100px 150px;
+}
+
+.section2 {
+    text-align: center;
+}
+
+.square {
+    width: 128px;
+    height: 128px;
+    border-radius: 15px;
+    border: 3px solid #3882f6;
+    flex: 0 0 auto;
+    margin-bottom: 16px;
+}
+
+.card-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 160px;
+    height: 160px;
+}
+
+.b2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
